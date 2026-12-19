@@ -3,143 +3,281 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nuele | Founder & Digital Artist</title>
+    <title>Nuele | Founder, Digital Artist & Sui Builder</title>
+    <meta name="description" content="Architecting sovereign intellectual property on Sui. Creator of Numb Polys (numbpolys.xyz).">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@1&family=Space+Mono:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,400;1,500&family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <nav class="navbar">
-        <div class="logo">Nuele</div>
-        <div class="nav-links">
-            <a href="#builds">provenance</a>
-            <a href="#connect">subscribe</a>
+    <!-- Lower-page ghosted torso backdrop (keeps head crisp in hero, dissolves below) -->
+    <div class="body-backdrop" aria-hidden="true">
+        <img src="nu1l.png" alt="" class="body-backdrop-img" id="bodyBackdropImg">
+        <div class="body-backdrop-fade"></div>
+        <div class="grain-overlay"></div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <a href="#" class="logo serif-italic">Nuele</a>
+        <div class="nav-links mono-text">
+            <a href="#provenance">provenance</a>
+            <a href="#numbpolys">numb polys</a>
+            <a href="#architecture">stack</a>
             <a href="#connect">connect</a>
         </div>
     </nav>
 
-    <header class="hero">
-        <div class="hero-archetype">
-            <div class="archetype-container">
-                <img src="nu1l.png" alt="Nuel - Founder" class="profile-crop">
-            </div>
-        </div>
-        
-        <div class="scroll-indicator">
-            <p>Scroll</p>
-            <div class="mouse"></div>
-        </div>
-    </header>
+    <main class="page-shell">
 
-    <section id="builds" class="timeline-section">
-        <div class="section-header reveal">
-            <h2 class="serif-title">provenance</h2>
-            <h1 class="main-headline">Architecting sovereign intellectual property. Designing the worlds that sustain it.</h1>
-            <p class="sub-headline">Bridging high-end digital art with scalable contract infrastructure across Sui.</p>
-        </div>
-
-        <div class="timeline">
-            <div class="timeline-item reveal">
-                <div class="timeline-meta">
-                    <span class="number">01</span>
-                    <span class="date mono-text">2023 - 2024</span>
-                </div>
-                <div class="timeline-content">
-                    <p>Roots in graphic and web design paved the way into the digital asset space. Early days navigating chain ecosystems evolved into a disciplined approach to professional trading across FX, commodities, and equities. Beyond the charts, the true alpha was found in community,forging connections with builders and understanding the underlying culture of decentralized networks.</p>
-                    <div class="execution-block mono-text">
-                        <span>market execution.</span><br>
-                        <span>network expansion.</span>
-                    </div>
-                </div>
+        <!-- HERO: Crisp head-and-shoulders framing -->
+        <header class="hero">
+            <div class="hero-portrait-frame">
+                <img
+                    src="nu1l.png"
+                    alt="Nuele — Founder & Digital Artist"
+                    class="hero-portrait-img"
+                    decoding="sync"
+                    fetchpriority="high"
+                >
+                <div class="hero-portrait-vignette"></div>
             </div>
 
-            <div class="timeline-item reveal">
-                <div class="timeline-meta">
-                    <span class="number">02</span>
-                    <span class="date mono-text">2025</span>
+            <div class="hero-content">
+                <div class="hero-eyebrow mono-text">
+                    <span class="pulse-dot"></span>
+                    <span>SUI ECOSYSTEM // FOUNDER &amp; DIGITAL ARTIST</span>
                 </div>
-                <div class="timeline-content">
-                    <p>A deliberate shift from participant to architect. Focus narrowed on engineering smart contracts and refining high-end vector design. This period was dedicated to laying the foundational infrastructure required to launch, distribute, and sustain authentic intellectual property on-chain.</p>
-                    <div class="execution-block mono-text">
-                        <span>contract logic deployed.</span><br>
-                        <span>design language solidified.</span>
-                    </div>
+                <h1 class="hero-title">
+                    Architecting <span class="serif-italic">sovereign</span><br>
+                    intellectual property.
+                </h1>
+                <p class="hero-sub">
+                    Designing brutalist digital worlds and the on-chain infrastructure that sustains them—led by <strong>Numb Polys</strong>.
+                </p>
+                <div class="hero-actions mono-text">
+                    <a href="https://mainnet.numbpolys.xyz" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                        Launch Armory ↗
+                    </a>
+                    <a href="https://numbpolys.xyz" target="_blank" rel="noopener noreferrer" class="btn-ghost">
+                        numbpolys.xyz
+                    </a>
                 </div>
             </div>
 
-            <div class="timeline-item reveal">
-                <div class="timeline-meta">
-                    <span class="number">03</span>
-                    <span class="date mono-text">2026</span>
+            <a href="#provenance" class="scroll-indicator mono-text" aria-label="Scroll to provenance">
+                <span>scroll</span>
+                <div class="scroll-line"></div>
+            </a>
+        </header>
+
+        <!-- PROVENANCE TIMELINE -->
+        <section id="provenance" class="content-section">
+            <div class="section-header reveal">
+                <span class="section-kicker mono-text">01 // PROVENANCE</span>
+                <h2 class="serif-title">From market execution to on-chain architecture.</h2>
+                <p class="sub-headline">
+                    Bridging high-end 3D and vector art with composable Move smart contracts and decentralized storage on Sui.
+                </p>
+            </div>
+
+            <div class="timeline">
+                <article class="timeline-item reveal">
+                    <div class="timeline-meta">
+                        <span class="number mono-text">01</span>
+                        <span class="date mono-text">2023 — 2024</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3 class="item-title">Foundations &amp; Culture</h3>
+                        <p>
+                            Roots in graphic design, 3D modeling, and web engineering paved the way into digital assets. Early days navigating chain ecosystems evolved into disciplined execution across FX, commodities, and equities. Beyond the charts, the real alpha was community—forging connections with builders and studying what makes decentralized networks endure.
+                        </p>
+                        <div class="tag-row mono-text">
+                            <span>market execution</span>
+                            <span>visual systems</span>
+                            <span>network expansion</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="timeline-item reveal">
+                    <div class="timeline-meta">
+                        <span class="number mono-text">02</span>
+                        <span class="date mono-text">2025</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3 class="item-title">Participant to Architect</h3>
+                        <p>
+                            A deliberate shift from observing to shipping. Focus narrowed on smart contract engineering, procedural PBR aesthetics, and scalable web infrastructure. This period was dedicated to laying the foundational infrastructure required to launch, distribute, and maintain authentic intellectual property fully on-chain without relying on brittle boilerplate.
+                        </p>
+                        <div class="tag-row mono-text">
+                            <span>contract logic deployed</span>
+                            <span>design language solidified</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="timeline-item reveal">
+                    <div class="timeline-meta">
+                        <span class="number mono-text">03</span>
+                        <span class="date mono-text">2026</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3 class="item-title">Numb Polys &amp; Sovereign IP</h3>
+                        <p>
+                            The convergence of engineering and brutalist visual identity. <strong>Numb Polys</strong>—a 1,111-piece composable collection on the Sui network—serves as the inaugural flagship launch. It marks the start of a broader initiative to build enduring, interactive IPs backed by verifiable on-chain mechanics.
+                        </p>
+                        <div class="tag-row mono-text">
+                            <span>numb polys deployed</span>
+                            <span>sui move + walrus</span>
+                            <span>sovereign ip established</span>
+                        </div>
+
+                        <!-- Strict 1:1 PFP / Specimen Frame (no missing MP4 404) -->
+                        <div class="media-container">
+                            <img
+                                src="1.png"
+                                alt="Numb Poly #1 Specimen Preview"
+                                class="timeline-specimen"
+                                loading="lazy"
+                            >
+                            <div class="media-overlay"></div>
+                            <span class="media-caption mono-text">SPECIMEN #001 // 1:1 ARCHIVE</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- FLAGSHIP SHOWCASE: NUMB POLYS -->
+        <section id="numbpolys" class="content-section">
+            <div class="section-header reveal">
+                <span class="section-kicker mono-text">02 // FLAGSHIP DEPLOYMENT</span>
+                <h2 class="serif-title">Numb Polys</h2>
+                <p class="sub-headline">
+                    1,111 composable 3D low-poly constructs engineered natively for Sui with real-time Armory customization and decentralized Walrus asset hosting.
+                </p>
+            </div>
+
+            <div class="flagship-grid reveal">
+                <div class="stat-card">
+                    <span class="stat-label mono-text">SUPPLY</span>
+                    <span class="stat-value">1,111</span>
+                    <span class="stat-note">Unique brutalist constructs on Sui Mainnet</span>
                 </div>
-                <div class="timeline-content">
-                    <p>The convergence of engineering and visual identity. Numb Polys a 1,111-piece collection on the Sui network serves as the inaugural launch. This marks the beginning of a broader initiative to build enduring IPs at the intersection of culture, brutalist geometry, and sovereign infrastructure.</p>
-                    <div class="execution-block mono-text">
-                        <span>Numb Polys deployed.</span><br>
-                        <span>sovereign ip established.</span>
-                    </div>
-                    
-                    <div class="media-container">
-                        <video 
-                            autoplay 
-                            loop 
-                            muted 
-                            playsinline 
-                            poster="1.png" 
-                            class="timeline-video">
-                            <source src="your-animation.mp4" type="video/mp4">
-                        </video>
-                        <div class="media-overlay"></div>
-                    </div>
+                <div class="stat-card">
+                    <span class="stat-label mono-text">COMPOSABILITY</span>
+                    <span class="stat-value">6 Layers</span>
+                    <span class="stat-note">Background, Base Body, Outfit, Eyes, Hair &amp; Headwear</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label mono-text">STORAGE</span>
+                    <span class="stat-value">Walrus</span>
+                    <span class="stat-note">Decentralized 2000×2000 PNG layer delivery</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label mono-text">VERIFICATION</span>
+                    <span class="stat-value">Ed25519</span>
+                    <span class="stat-note">BCS-attested mint &amp; Armory equip signatures</span>
                 </div>
             </div>
-        </div>
-    </section>
 
-    <section id="connect" class="connect-section reveal">
-        <div class="connect-box">
-            <h2 class="serif-title">the early signal</h2>
-            <p>Join the network for early updates on new art drops, IP developments, and infrastructure deployments.</p>
-            <form class="subscribe-form" action="https://formspree.io/f/mpqvkknv" method="POST">
-                <input type="email" name="email" placeholder="enter your email..." required>
-                <button type="submit">subscribe →</button>
-            </form>
-        </div>
-        
-        <div class="social-links mono-text">
-            <span>x: @Nue1e</span>
-            <span>github: /Nuele</span>
-            <span>telegram: @Nue1e</span>
-        </div>
-    </section>
+            <div class="flagship-cta-row reveal">
+                <a href="https://numbpolys.xyz" target="_blank" rel="noopener noreferrer" class="link-card">
+                    <div>
+                        <span class="link-kicker mono-text">PORTAL</span>
+                        <h3>numbpolys.xyz</h3>
+                        <p>Explore the lore, collection overview, and ecosystem roadmap.</p>
+                    </div>
+                    <span class="arrow mono-text">↗</span>
+                </a>
+                <a href="https://mainnet.numbpolys.xyz" target="_blank" rel="noopener noreferrer" class="link-card">
+                    <div>
+                        <span class="link-kicker mono-text">LIVE APPLICATION</span>
+                        <h3>mainnet.numbpolys.xyz</h3>
+                        <p>Open the Armory Vault, equip/unequip traits, and inspect live attested renders.</p>
+                    </div>
+                    <span class="arrow mono-text">↗</span>
+                </a>
+            </div>
+        </section>
 
-    <footer>
-        <p class="mono-text">&copy; 2026 Nuele. all rights reserved.</p>
-    </footer>
+        <!-- INFRASTRUCTURE STACK -->
+        <section id="architecture" class="content-section">
+            <div class="section-header reveal">
+                <span class="section-kicker mono-text">03 // INFRASTRUCTURE</span>
+                <h2 class="serif-title">Built to own every layer.</h2>
+            </div>
+
+            <div class="stack-grid reveal">
+                <div class="stack-item">
+                    <span class="mono-text stack-index">I.</span>
+                    <h4>On-Chain Logic</h4>
+                    <p>Sui Move contracts with BCS-verified attestation (NUMBPOLYS_MINT_V1 &amp; NUMBPOLYS_IMAGE_V1) enforcing canonical trait ordering and single-use wallet-bound minting.</p>
+                </div>
+                <div class="stack-item">
+                    <span class="mono-text stack-index">II.</span>
+                    <h4>Compositing Engine</h4>
+                    <p>Low-overhead serverless rendering pipeline compositing high-resolution Walrus layers on demand with deduplicated edge caching and live trait switching.</p>
+                </div>
+                <div class="stack-item">
+                    <span class="mono-text stack-index">III.</span>
+                    <h4>Visual Direction</h4>
+                    <p>Blender procedural PBR shading, brutalist low-poly geometry, vector precision, and dark-mode editorial interfaces built without generic templates.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONNECT & SUBSCRIBE -->
+        <section id="connect" class="connect-section reveal">
+            <div class="connect-box">
+                <span class="section-kicker mono-text">04 // TRANSMISSION</span>
+                <h2 class="serif-title">the early signal</h2>
+                <p>Join the network for early dispatches on new art drops, IP expansions, and infrastructure deployments.</p>
+                <form class="subscribe-form" action="https://formspree.io/f/mpqvkknv" method="POST">
+                    <input type="email" name="email" placeholder="enter your email..." required>
+                    <button type="submit" class="mono-text">subscribe →</button>
+                </form>
+            </div>
+
+            <div class="social-links mono-text">
+                <a href="https://x.com/Nue1e" target="_blank" rel="noopener noreferrer">x: @Nue1e ↗</a>
+                <a href="https://github.com/Nuele" target="_blank" rel="noopener noreferrer">github: /Nuele ↗</a>
+                <a href="https://t.me/Nue1e" target="_blank" rel="noopener noreferrer">telegram: @Nue1e ↗</a>
+            </div>
+        </section>
+
+        <footer>
+            <p class="mono-text">&copy; 2026 Nuele // All rights reserved.</p>
+            <p class="mono-text footer-right">BUILT ON SUI</p>
+        </footer>
+
+    </main>
 
     <script>
         const reveals = document.querySelectorAll('.reveal');
-        
-        const observerOptions = {
-            root: null,
-            rootMargin: '0px',
-            threshold: 0.15 
-        };
-
-        const observer = new IntersectionObserver((entries, observer) => {
-            entries.forEach(entry => {
+        const observer = new IntersectionObserver((entries, obs) => {
+            entries.forEach((entry) => {
                 if (entry.isIntersecting) {
                     entry.target.classList.add('active');
-                    observer.unobserve(entry.target); 
+                    obs.unobserve(entry.target);
                 }
             });
-        }, observerOptions);
+        }, { threshold: 0.12 });
+        reveals.forEach((el) => observer.observe(el));
 
-        reveals.forEach(reveal => {
-            observer.observe(reveal);
-        });
+        const navbar = document.getElementById('navbar');
+        const bodyBackdropImg = document.getElementById('bodyBackdropImg');
+
+        window.addEventListener('scroll', () => {
+            const y = window.scrollY;
+            navbar.classList.toggle('scrolled', y > 40);
+            if (bodyBackdropImg) {
+                const shift = Math.min(y * 0.06, 90);
+                bodyBackdropImg.style.transform = `translate3d(0, -${shift}px, 0)`;
+            }
+        }, { passive: true });
     </script>
 </body>
 </html>
